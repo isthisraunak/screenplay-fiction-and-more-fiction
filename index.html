@@ -167,6 +167,34 @@
                 font-size: 1.8rem;
             }
         }
+
+        .coming-soon-box {
+            margin: 60px auto;
+            padding: 30px 40px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 12px;
+            text-align: center;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            max-width: 600px;
+        }
+
+        .coming-soon-box:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+        }
+
+        .coming-soon-box .teaser {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: white;
+        }
+
+        .coming-soon-box .full-message {
+            font-size: 1.1rem;
+            color: white;
+            line-height: 1.6;
+        }
     </style>
 </head>
 <body>
@@ -1713,6 +1741,11 @@ say no. You're a dumb motherfucker.</div>
 talking.</div>
 
             <div style="text-align: center; font-weight: 700; margin: 40px 0; font-size: 14pt;">The D-Day</div>
+
+            <div class="coming-soon-box" onclick="this.querySelector('.teaser').style.display='none'; this.querySelector('.full-message').style.display='block';">
+                <div class="teaser">More Coming Soon</div>
+                <div class="full-message" style="display: none;">The full version of the screenplay is going to be released on Amazon as a book soon</div>
+            </div>
         </div>
     </div>
 </body>
