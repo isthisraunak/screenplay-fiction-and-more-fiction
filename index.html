@@ -1,0 +1,1719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiction and More Fiction - Screenplay</title>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, 'Times New Roman', serif;
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            color: #e0e0e0;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .header {
+            max-width: 900px;
+            margin: 0 auto 40px;
+            text-align: center;
+            padding: 40px 20px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 12px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .header h1 {
+            font-family: Georgia, 'Times New Roman', serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: #ffffff;
+            letter-spacing: 1px;
+        }
+
+        .header .subtitle {
+            font-size: 1rem;
+            color: #999;
+            margin-bottom: 25px;
+        }
+
+        .download-btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: transform 0.2s, box-shadow 0.2s;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+        }
+
+        .screenplay-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 60px 80px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+            border-radius: 4px;
+            min-height: 800px;
+        }
+
+        .screenplay {
+            font-family: 'Courier Prime', monospace;
+            font-size: 12pt;
+            line-height: 1.5;
+            color: #000000;
+        }
+
+        .scene-heading {
+            font-weight: 700;
+            margin-top: 24px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+        }
+
+        .action {
+            margin-bottom: 12px;
+            white-space: pre-wrap;
+        }
+
+        .character {
+            margin-top: 12px;
+            margin-left: 220px;
+            margin-bottom: 0;
+            text-transform: uppercase;
+        }
+
+        .parenthetical {
+            margin-left: 180px;
+            margin-bottom: 0;
+        }
+
+        .dialogue {
+            margin-left: 140px;
+            margin-right: 140px;
+            margin-bottom: 12px;
+            white-space: pre-wrap;
+        }
+
+        .transition {
+            margin-top: 12px;
+            margin-bottom: 12px;
+            text-align: right;
+            text-transform: uppercase;
+        }
+
+        .page-break {
+            page-break-after: always;
+            margin: 40px 0;
+            border-top: 1px dashed #ccc;
+            padding-top: 20px;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            
+            .header {
+                display: none;
+            }
+            
+            .screenplay-container {
+                box-shadow: none;
+                padding: 1in;
+                max-width: 8.5in;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .screenplay-container {
+                padding: 40px 30px;
+            }
+            
+            .character {
+                margin-left: 80px;
+            }
+            
+            .parenthetical {
+                margin-left: 60px;
+            }
+            
+            .dialogue {
+                margin-left: 40px;
+                margin-right: 40px;
+            }
+            
+            .header h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Fiction and More Fiction</h1>
+        <p class="subtitle">By Raunak Singh Negi</p>
+        <button class="download-btn" onclick="window.print()">Download as PDF</button>
+    </div>
+
+    <div class="screenplay-container">
+        <div class="screenplay">
+            <div class="scene-heading">INT. MASTER BEDROOM - NIGHT</div>
+            <div class="action">In a room with a giant, queen-size bed in the middle of the 
+room, with cherry red bedsheet, and pillows with white 
+covers, there stands a man with a pistol in his hand. He is 
+white and in his mid 30s to late 30s, he have a mustache and 
+a common indistinguishable hairstyle. The pistol is pointed 
+to a girl, she's is in her mid 20s, she is white too, isn't 
+fat, but isn't slim either, she have nice long hair, and is 
+wearing a regular nighty.</div>
+
+            <div class="character">MAN</div>
+            <div class="parenthetical">(voice raising as he is 
+saying the next word.)</div>
+            <div class="dialogue">I told you, didn't I? I told you, 
+didn't I?</div>
+
+            <div class="character">GIRL</div>
+            <div class="dialogue">I didn't mean to, I wasn't aware of 
+the consequences.</div>
+
+            <div class="character">MAN</div>
+            <div class="parenthetical">(Spoke the moment she said 
+con- in consequences.)</div>
+            <div class="dialogue">Oh, you didn't knew of the 
+consequences? Are you a fucking 
+retard? Like your fucking brother? 
+That's where you get your 
+retardness?</div>
+
+            <div class="character">GIRL</div>
+            <div class="parenthetical">(Angry from listening 
+about her brother, but is 
+afraid of the gun 
+pointed, so, suppressed 
+the emotions.)</div>
+            <div class="dialogue">I.. I'll try my best... my best to 
+fix the thing... just put the 
+fucking gun down.</div>
+
+            <div class="character">MAN</div>
+            <div class="dialogue">I won't, I fucking won't put the 
+gun down. In fact, I plan on using 
+this gun, and it just happens to be 
+that there's a girl standing in 
+front of my eyes, who have a done a 
+sin to her husband, enough that she 
+deserves death.</div>
+
+            <div class="character">GIRL</div>
+            <div class="dialogue">Listen.. We can fix this, I can fix 
+this..</div>
+
+            <div class="character">MAN</div>
+            <div class="dialogue">No, you can't, you're lying, you're 
+a fucking liar, you shouldn't had 
+done it.</div>
+
+            <div class="character">GIRL</div>
+            <div class="dialogue">Just give me some time?</div>
+
+            <div class="character">MAN</div>
+            <div class="dialogue">Fuck you! You want time? It took me 
+ten mother fucking years, 1-0, ten, 
+years to make the reputation, the 
+reputation you fucked in a day. IN 
+A FUCKING DAY!</div>
+
+            <div class="character">GIRL</div>
+            <div class="dialogue">People forget, they will forget 
+this too...</div>
+
+            <div class="character">MAN</div>
+            <div class="dialogue">No! NO! NO! No they won't! They 
+won't forget, they won't fucking 
+forget, they won't forget how I, 
+got cheated on, and the funny thing 
+is, that my wife cheated on me with 
+a fucking retard! I think you have 
+a thing for retards, did you fuck 
+your brother too? I saw him peaking 
+at your boobs while you serve him 
+food!</div>
+
+            <div class="character">GIRL</div>
+            <div class="dialogue">Don't you dare!</div>
+
+            <div class="character">MAN</div>
+            <div class="dialogue">I have seen him, I have seen him, 
+oh boy, I have seen him...</div>
+
+            <div class="character">GIRL</div>
+            <div class="dialogue">Don't you say another word!</div>
+
+            <div class="character">MAN</div>
+            <div class="dialogue">Oh boy, I got a confession out of 
+this bitch! I have that sister 
+fucking retard look at your when 
+your panty lines are visible!</div>
+
+            <div class="character">GIRL</div>
+            <div class="dialogue">DON'T YOU FUCKING SAY ANOTHER 
+MOTHER FUCKING WORD! YOU SMALL DICK 
+BITCH!</div>
+
+            <div class="action">As she said the word BITCH, the man punches her in the face 
+with his gun, and she falls on the floor, she tries to stand 
+up, and as she comes on all four, he hits in the face with 
+his kick, she is again on the floor. She tries to run out of 
+the room, but we hear a bang!</div>
+
+            <div class="transition">CUT TO BLACK.</div>
+
+            <div class="scene-heading">EXT. BUSY ROAD - DAY</div>
+            <div class="action">The same man is on the passenger's side, and there's another 
+guy driving the car, the person is Indian, about the same age 
+as the other guy, though he is much more brown. It is a fiveseater car, no one in the back seats, but some black 
+dufflebags. The windows are up, the air conditioner is to the 
+max, and the guys have a drink each and the man have a 
+cigarette too.</div>
+
+            <div class="character">MAN</div>
+            <div class="dialogue">Pass me that smoke tray, will ya?</div>
+
+            <div class="character">INDIAN GUY</div>
+            <div class="parenthetical">(passes)</div>
+            <div class="dialogue">Here</div>
+
+            <div class="character">MAN</div>
+            <div class="parenthetical">(using the tray)</div>
+            <div class="dialogue">Tell me, uhm, tell me more about 
+India.</div>
+
+            <div class="character">INDIAN GUY</div>
+            <div class="dialogue">That's what you want to know? Do 
+you ask every colored guy about 
+their country?</div>
+
+            <div class="character">MAN</div>
+            <div class="dialogue">No! Are you calling me a racist?</div>
+
+            <div class="character">INDIAN GUY</div>
+            <div class="dialogue">Kinda.</div>
+
+            <div class="character">MAN</div>
+            <div class="dialogue">No, I am not a racist...</div>
+
+            <div class="character">INDIAN GUY</div>
+            <div class="dialogue">I think you are, you are big one...</div>
+
+            <div class="character">MAN</div>
+            <div class="dialogue">I just asked you about it, because 
+I thought,</div>
+
+            <div class="character">INDIAN GUY</div>
+            <div class="parenthetical">(didn't let him finish the 
+sentence)</div>
+            <div class="dialogue">Because you thought, I'm an 
+immigrant? I was born here in the 
+states.</div>
+
+            <div class="character">MAN</div>
+            <div class="dialogue">Tsk.. I didn't mean that... I 
+thought, I'll ask you this because 
+you went to spend the holidays down 
+there in India...</div>
+
+            <div class="character">INDIAN GUY</div>
+            <div class="dialogue">You didn't meant that..</div>
+
+            <div class="character">MAN</div>
+            <div class="dialogue">Yes, I did..</div>
+
+            <div class="character">INDIAN GUY</div>
+            <div class="dialogue">No, you didn't..</div>
+
+            <div class="character">MAN</div>
+            <div class="dialogue">Fuck you man, you don't think that 
+I make fun of you, you're my 
+brother from another mother... I 
+even learnt Indian songs for you..</div>
+
+            <div class="character">INDIAN GUY</div>
+            <div class="dialogue">You did? You learnt Indian songs? 
+This better not be some racist 
+thing, or I'll fuck you like a 
+pig..</div>
+
+            <div class="character">MAN</div>
+            <div class="dialogue">You'll fuck me like you're a pig? 
+Oink Oink... Oink Oink...</div>
+
+            <div class="character">INDIAN GUY</div>
+            <div class="dialogue">I'll fuck you like you're a pig...</div>
+
+            <div class="character">MAN</div>
+            <div class="dialogue">I knew it, I knew you Indians have 
+a thing for animals.</div>
+
+            <div class="character">INDIAN GUY</div>
+            <div class="dialogue">Oh god,</div>
+
+            <div class="character">MAN</div>
+            <div class="dialogue">Out of all, a pig VJ? That's why 
+your fiance look like one!</div>
+
+            <div class="character">VJ</div>
+            <div class="dialogue">You mother fucker....</div>
+
+            <div class="character">MAN</div>
+            <div class="parenthetical">(sings the stereotypical 
+Indian song)</div>
+            <div class="dialogue">Ting ting ting ting...</div>
+
+            <div class="character">VJ</div>
+            <div class="dialogue">Sorry god, I'm going to kill an 
+American today...</div>
+
+            <div class="character">MAN</div>
+            <div class="parenthetical">(laughs)</div>
+            <div class="dialogue">You kill me in your dreams, you 
+better wake up and apologize.</div>
+
+            <div class="character">VJ</div>
+            <div class="dialogue">Stop quoting movie lines.</div>
+
+            <div class="character">MAN</div>
+            <div class="dialogue">I will do what I please..</div>
+
+            <div class="character">VJ</div>
+            <div class="dialogue">Giving me a blowjob is the thing 
+that'll please you...</div>
+
+            <div class="character">MAN</div>
+            <div class="dialogue">You're mistaken...</div>
+
+            <div class="character">VJ</div>
+            <div class="dialogue">No, I am not, I know you have a 
+thing or two for me...</div>
+
+            <div class="character">MAN</div>
+            <div class="dialogue">I think you have it for me...</div>
+
+            <div class="action">There's an awkward silence for sometime, and that breaks with 
+VJ chuckling followed with the Man.</div>
+
+            <div class="character">MAN</div>
+            <div class="parenthetical">(while laughing)</div>
+            <div class="dialogue">I think, you should pull up, I 
+gotta use the bathroom.</div>
+
+            <div class="character">VJ</div>
+            <div class="dialogue">Want me to come in with you? You 
+can taste it...</div>
+
+            <div class="character">MAN</div>
+            <div class="dialogue">You bitch.</div>
+
+            <div class="character">VJ</div>
+            <div class="parenthetical">(trying to control his 
+laughter)</div>
+            <div class="dialogue">Uhm, uh, huh, you should, uhm, wear 
+a fucking a diaper, your blader is 
+fucked up.</div>
+
+            <div class="character">MAN</div>
+            <div class="dialogue">I just drink a lot of water...</div>
+
+            <div class="character">VJ</div>
+            <div class="dialogue">No you don't, I have only seen you 
+drinking alcohol or soda..</div>
+
+            <div class="character">MAN</div>
+            <div class="dialogue">No, I drink water too... Matter of 
+fact, I'll go in and buy a water 
+bottle...</div>
+
+            <div class="character">VJ</div>
+            <div class="dialogue">I hope you do...</div>
+
+            <div class="scene-heading">EXT. GAS STATION - CONTINUOUS</div>
+            <div class="action">VJ pulls up to a gas station, he parks the car not so far 
+from the station. The man runs almost immediately to the gas 
+station and runs to the bathroom, while VJ is walking to it.</div>
+
+            <div class="scene-heading">INT. GAS STATION - CONTINUOUS</div>
+            <div class="action">It's a regular gas station, with a hispanic girl behind the 
+counter, the girl looks young. She is late teens, early 20s. 
+She is on her phone, and looks up once to see who entered and 
+back on the phone. 
+
+VJ looks around, and goes to different aisles to check what 
+they have. He takes a few items, and goes to register, and 
+hands the item to the girl there. She looks up.</div>
+
+            <div class="character">HISPANIC GIRL</div>
+            <div class="dialogue">Just this?</div>
+
+            <div class="character">VJ</div>
+            <div class="dialogue">That'd be all</div>
+
+            <div class="action">She starts to scan the items.</div>
+
+            <div class="character">VJ</div>
+            <div class="dialogue">Uhm, how's the day been?</div>
+
+            <div class="character">HISPANIC GIRL</div>
+            <div class="parenthetical">(not interested much)</div>
+            <div class="dialogue">Not so bad...</div>
+
+            <div class="character">VJ</div>
+            <div class="dialogue">Hmm, mine wasn't so bad either..</div>
+
+            <div class="character">HISPANIC GIRL</div>
+            <div class="dialogue">Alright, that's good.</div>
+
+            <div class="character">VJ</div>
+            <div class="dialogue">I'm VJ by the way..</div>
+
+            <div class="character">HISPANIC GIRL</div>
+            <div class="dialogue">Nice... nice initials..</div>
+
+            <div class="character">VJ</div>
+            <div class="dialogue">It's Vijay, but people can't really 
+pronounce it, so, I decided on VJ.</div>
+
+            <div class="character">HISPANIC GIRL</div>
+            <div class="dialogue">Oh, uhm, that's the story then...</div>
+
+            <div class="character">VJ</div>
+            <div class="dialogue">That is the story... what's your 
+name?</div>
+
+            <div class="character">HISPANIC GIRL</div>
+            <div class="dialogue">Dani.</div>
+
+            <div class="character">VJ</div>
+            <div class="dialogue">That is a good name right there..</div>
+
+            <div class="character">DANI</div>
+            <div class="dialogue">Thank you...</div>
+
+            <div class="character">VJ</div>
+            <div class="dialogue">Are you from around here?</div>
+
+            <div class="character">DANI</div>
+            <div class="dialogue">If you're thinking of asking for my 
+instagram or something, I'll tell 
+you now, that's not happening at 
+all.</div>
+
+            <div class="character">VJ</div>
+            <div class="dialogue">Whoa, I just, I was just asking 
+your name, trying to have a small 
+talk...</div>
+
+            <div class="character">DANI</div>
+            <div class="dialogue">That better be just small talk, 
+cause you look like a uncle.</div>
+
+            <div class="character">VJ</div>
+            <div class="dialogue">Uncle? I'm 32...</div>
+
+            <div class="character">DANI</div>
+            <div class="dialogue">You like you're from the '32..</div>
+
+            <div class="character">VJ</div>
+            <div class="parenthetical">(speechless)</div>
+
+            <div class="character">DANI</div>
+            <div class="dialogue">That's $29.45, cash or card?</div>
+
+            <div class="action">VJ brings his wallet out, and the man is coming towards them 
+while drying his hands with his handkerchief, VJ takes out a 
+$100 bill and hands it to Dani. The man is all excited.</div>
+
+            <div class="character">MAN</div>
+            <div class="parenthetical">(to Dani with his dried 
+off hand)</div>
+            <div class="dialogue">Hey, I'm Matt!</div>
+
+            <div class="character">DANI</div>
+            <div class="dialogue">Not again...</div>
+
+            <div class="character">VJ</div>
+            <div class="dialogue">Leave it...</div>
+
+            <div class="character">MATT</div>
+            <div class="dialogue">What happened between you?</div>
+
+            <div class="action">VJ put hand on his shoulder, and started walking towards the 
+door.</div>
+
+            <div class="character">MATT</div>
+            <div class="dialogue">What happened between you two man? 
+You always cock-block me.</div>
+
+            <div class="character">VJ</div>
+            <div class="parenthetical">(laughs a bit)</div>
+            <div class="dialogue">I ain't cock-blocking you man..</div>
+
+            <div class="character">MATT</div>
+            <div class="dialogue">What did you say to her?</div>
+
+            <div class="action">As he was saying this, VJ's phone rang and he picked it up.</div>
+
+            <div class="character">VJ</div>
+            <div class="dialogue">Hmm,... Hmmm, we'll be there...
+(looks at his watch)
+In an hour maybe? Sure. We'll be 
+there.</div>
+
+            <div class="action">Puts the phone down.</div>
+
+            <div class="character">MATT</div>
+            <div class="dialogue">Was that the call?</div>
+
+            <div class="character">VJ</div>
+            <div class="dialogue">It was.</div>
+
+            <div class="character">MATT</div>
+            <div class="dialogue">What's the location?</div>
+
+            <div class="character">VJ</div>
+            <div class="dialogue">The old warehouse behind the jeans 
+factory.</div>
+
+            <div class="character">MATT</div>
+            <div class="dialogue">In an hour, huh.</div>
+
+            <div class="character">VJ</div>
+            <div class="dialogue">We got some time before that..</div>
+
+            <div class="character">MATT</div>
+            <div class="dialogue">Let's go to the club then?</div>
+
+            <div class="character">VJ</div>
+            <div class="dialogue">In the morning?</div>
+
+            <div class="character">MATT</div>
+            <div class="dialogue">It's probably night in India...</div>
+
+            <div class="character">VJ</div>
+            <div class="dialogue">You motherfucker...</div>
+
+            <div class="character">MATT</div>
+            <div class="dialogue">Come on...</div>
+
+            <div class="action">They walk to the car while laughing. VJ sits at the driver's 
+seat and Matt at the passenger's.</div>
+
+            <div class="transition">CUT TO BLACK.</div>
+
+            <div class="page-break"></div>
+
+            <div style="text-align: center; font-weight: 700; margin: 30px 0;">Chapter 1: The Newbies</div>
+
+            <div class="scene-heading">INT. CINEMA HOUSE - LATE NIGHT</div>
+            <div class="action">There are two boys walking out of a theatre, both of them are 
+around the similar heights, and wear similar clothes, Oscar, 
+with a shaggy mullet is wearing a navy blue hoodie, black 
+jeans and white sneakers which are almost yellow, and 
+Michael, the other one, is wearing a black sweatshirt, navy 
+blue jeans and black sneakers.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="parenthetical">(in a non-angry but angry 
+tone)</div>
+            <div class="dialogue">The movie was full of shit man, I 
+fucking wasted the last fucking 
+thirty-fucking-five dollars 
+watching this shit.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">That's a lot of fucking and a lot 
+of hate towards it.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Don't bring me to another of these 
+non-plot movies, I don't like them 
+at all, and if you do, please make 
+sure to buy-my-ticket-too.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">The movie we just saw, that's 
+called, Ci-Ne-Ma and you're a dumb 
+monkey if you don't like that.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">You fucking asshole, you think I'm 
+a monkey? That fucking girl 
+bouncing on that skinny boy's dick 
+for the entire movie was a dumb 
+mother fucking monkey.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">I wouldn't go as far as calling Mia 
+a fucking donkey.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">The first rule of becoming a new 
+rich is you never go telling 
+everybody so quick, and especially 
+when you're a fucking whore. That's 
+why she was a whore, she was as 
+dumb as they get.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">He's surely gonna win an Oscar for 
+this...</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Man, this film don't even the Oscar 
+walking next to me.</div>
+
+            <div class="scene-heading">EXT. OUTSIDE THE THEATRE - CONTINUOUS</div>
+            <div class="action">As they are exiting the cinema house, Oscar notices a group 
+of young girls going by, and checks her out.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">At 3 O' Clock.</div>
+
+            <div class="action">Michael looks over the right, at exactly 3 O' Clock as Oscar 
+said to check out a bunch of ladies walking by.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">I always knew dogs had some supersmelling shit, but you got fucking 
+super-eyes and shit.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">That's what they know me for.</div>
+
+            <div class="action">They start walking towards the girls.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">The black one looks good.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">There ain't no black girl there.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">I meant the girl in the black 
+dress...</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">That's navy fucking blue, like your 
+fucking jeans, fucking color-blind 
+asshole.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">I ain't no color blind, it's my 
+vitamin a deficiency.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="parenthetical">(fake emotional resonance, 
+sarcasm)</div>
+            <div class="dialogue">You never told me about that? What 
+stage? Is this the final one? Don't 
+tell me that you're leaving me so 
+young....</div>
+
+            <div class="action">Oscar laughs a bit, and so does Michael.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">What do you think, should we 
+approach them?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">I don't know about that, we're 
+pretty wasted, and they look like 
+they're a bit richer than us.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">God have fucked us in the ass, 
+poverty is a bitch, the biggest one 
+there is, even bigger than your 
+sister.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">I mean, she is a bitch, but don't 
+call her a bitch, only me and her 
+pretty lesbian friend can call her 
+a bitch.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="parenthetical">(sarcastic seriousness)</div>
+            <div class="dialogue">And, especially, when she's fucking 
+her with a dildo.</div>
+
+            <div class="action">Oscar stopped walking and then Michael does after taking one 
+more step than him.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="parenthetical">(mildly angry)</div>
+            <div class="dialogue">Fuck you, fuck you, man. Calling my 
+sister a lesbian ain't fucking 
+funny man.</div>
+
+            <div class="action">Micheal starts walking and so does Oscar after a second.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Chill out man, it's not that 
+serious, just a joke, and it 
+doesn't matter that you don't 
+believe that she's a lesbian, but 
+I've seen your sister being an inch 
+extra touching with her lesbian 
+bitch.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">I didn't knew you had super-eyes 
+too.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">The "super-eyes" was a joke just 
+like your sister being pegged by 
+her friend. You ain't shit.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">That hurted my feelings.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">"Hurted" ain't a fucking word. 
+You're a bigger monkey than the 
+director.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">The Baker guy?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="parenthetical">(in genuine confusion)</div>
+            <div class="dialogue">Who's the baker guy?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">He's the director.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">He's a baker? No wonder that film 
+was full of sugar.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">No, his last name is Baker,</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">What's his first?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">I think something with an "S".</div>
+
+            <div class="character">MICHEAL</div>
+            <div class="dialogue">Sam?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="parenthetical">(nods no)</div>
+            <div class="dialogue">Tsk.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Simon?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="parenthetical">(nods no)</div>
+            <div class="dialogue">Tsk.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Sean?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="parenthetical">(imitating Christoph 
+Waltz' Hans Landa)</div>
+            <div class="dialogue">Bravo.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Sean Baker, what other films have 
+he made?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">There's this called, "The Florida 
+Project" and there's another called 
+"Tangerine"...</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Did they have prostitutes in them?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Yes?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">He is what Scorsese is for 
+gangsters.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Bravo again!</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="parenthetical">(looking forward, in a 
+genuine disappointment)</div>
+            <div class="dialogue">Did we lose the girls? Oh fuck me.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">This is cause of your bloody dumb 
+questions.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Bitch you're dumb for saying "the 
+baker guy" instead of just saying 
+"the director".</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Well, I did say he was the director 
+but you still went ahead asking me 
+his fucking name.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Well, I was intrigued to know.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Well, they don't be mad at me for 
+losing those pretty girls.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">We don't know if they were 
+pretty...</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">What?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">They had a sexy body, but we 
+couldn't see their faces, so, I 
+won't just say that they were 
+"pretty".</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">What do you mean?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">What I mean is that those girls 
+perfectly sit in the box labeled 
+"SEXY" but not "PRETTY" or 
+"BEAUTIFUL".</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">So, you're saying that if you had 
+seen those girls' face and by some 
+chance they didn't had a sexy face-</div>
+
+            <div class="action">Michael cuts him off.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">I don't like girls with sexy face, 
+you know that, I like girls with a 
+"Cute and Innocent Face".</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">You want them to have a sexy body, 
+but a cute face?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Well yeah, I want that.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">You're one big asshole,</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Ain't bigger than your sister's 
+when her "Friend" is done with her 
+dildo.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="parenthetical">(angry and attempts to 
+fight him a bit)</div>
+            <div class="dialogue">You fucking asshole...</div>
+
+            <div class="transition">CUT TO:</div>
+
+            <div class="page-break"></div>
+
+            <div class="scene-heading">INT. LIVING ROOM - MORNING</div>
+            <div class="action">Oscar is still sleeping while Michael just woke up, he is on 
+the couch while Oscar is on the ground with a shitty-mattress 
+under him. Michael's mother, Paulina, brings some coffee and 
+some breakfast for them and she puts on the table while he is 
+browsing Netflix to find something good to put on while he 
+eats his breakfast.</div>
+
+            <div class="character">PAULINA</div>
+            <div class="parenthetical">(after putting the 
+breakfast, goes over to 
+Oscar)</div>
+            <div class="dialogue">Hey, Oscar, I brought you some 
+breakfast.</div>
+
+            <div class="action">She's a kind lady, and know Oscar for as long as Michael 
+knows him. After a lot of gentle shakes, he finally wakes up, 
+and she leaves the room.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Thank you, auntie.</div>
+
+            <div class="action">He is stretching, and makes some noises as one do when they 
+wake up after a heavy night.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Wakey Wakey!</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Is that how your mother makes you 
+awake?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="parenthetical">(imitates him)</div>
+            <div class="dialogue">Is that how your mother makes you 
+awake?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Smell's nice, what's she made?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Let's see, we have some eggs, 
+scrambled, some bread, and some 
+coffee and some salad for me... 
+Yeah that's about it.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Well... that's nice....</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Okay, then eat up quick, we gotta 
+go to the diner to have some talk?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Oh yeah, but we gotta meet up my 
+sister first,</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">You're gonna finally ask her?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Don't make me curse this early in 
+the morning.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Okay, big boy...</div>
+
+            <div class="transition">CUT TO:</div>
+
+            <div class="scene-heading">INT. GAS STATION - ABOUT FIFTEEN MINUTES LATER</div>
+            <div class="action">Oscar and Michael enter the gas station and finds Dani 
+standing at the register, and is on her phone, but the ring 
+that the door does, made her look up.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Hi Dani!</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Hi Dany!</div>
+
+            <div class="character">DANI</div>
+            <div class="dialogue">It's Daa-Nee, Michael</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="parenthetical">(imitates her)</div>
+            <div class="dialogue">It's Daa-Nee, Micheal</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Ignore him, listen, yesterday we 
+were at this meeting and they have 
+asked us to come and meet them 
+today, and we're going there right 
+now, and-</div>
+
+            <div class="character">DANI</div>
+            <div class="parenthetical">(cuts him off)</div>
+            <div class="dialogue">Are you doing something illegal?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">What? No! Nothing illegal, it's 
+just, uhm, just some pick-and-drop.</div>
+
+            <div class="character">DANI</div>
+            <div class="dialogue">Pick-and-Drop? What are you picking 
+and what are you dropping?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Some packages from their old place 
+to their new one.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">We're like movers.</div>
+
+            <div class="character">DANI</div>
+            <div class="dialogue">You're not moving any humans are 
+you?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">What! Why would we move any humans? 
+I told you to stop listening to 
+those true-crime podcasts, didn't 
+I?</div>
+
+            <div class="character">DANI</div>
+            <div class="dialogue">I'll listen to whatever I want to.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Whoa, that's not the way to talk to 
+your hermano.</div>
+
+            <div class="character">DANI</div>
+            <div class="dialogue">You stay out of this!</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Would you step outside for a 
+moment?</div>
+
+            <div class="action">Michael, looks to Oscar and is a bit annoyed, but he lits his 
+cigarette and walks out of the station.</div>
+
+            <div class="transition">CUT TO:</div>
+
+            <div class="scene-heading">EXT. GAS STATION</div>
+            <div class="action">Michael is standing not-so-far away from the station, and he 
+is smoking that cigarette, after a few puffs, strolling 
+around, and humming some song, he sees Oscar is back outside, 
+he is a bit annoyed from his sister.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="parenthetical">(in an angrier tone)</div>
+            <div class="dialogue">Okay, let's go now!</div>
+
+            <div class="action">He tosses the key towards Michael and he catches it.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Guess I'm driving.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="parenthetical">(angry)</div>
+            <div class="dialogue">Everyday that she's in the states, 
+she's becoming a bigger bitch!</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Cool down, man.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Da-fuck I should cool down for?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">First that lesbian friend of hers, 
+now talking back to me, I should've 
+let her in the mess.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Let the anger out...</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">I pay her rent, I pay for her 
+tuition, I wrote her college 
+applications, can you believe that? 
+I wrote her fucking college 
+applications! 
+(imitates being a nerd)
+"The grocery list grew moist and 
+crinkly in my hand." She never went 
+to grocery shopping ever in her 
+fucking life, she was too afraid of 
+people other than me, our parents, 
+and herself. 
+(pauses)
+And, now, she thinks that I've done 
+nothing for her. It was either me 
+or her in school back home, and it 
+wasn't like I was dumb, I was a 
+good student, they called me 
+Einstein's half nut-</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="parenthetical">(laughs)</div>
+            <div class="dialogue">What! They called you what?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Einstein's</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Einstein's half nut? Not even a 
+full one?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">You don't know the story behind it, 
+and that's why you're laughing.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Tell me the story behind it.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">In my physics class, we had a 
+hundred student, and in the mid-
+term exams, I scored the highest-</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">And it was?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">25 out of a hundred.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">And that was the highest?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">It was a hard exam man!</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Okay, I'll take your word for it.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">You have to, why would I lie?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">I'm not saying that you're lying.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">But you're indirectly saying that.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">I am not saying that.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Yes you are, I see it in your eyes.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">You see what in my eyes?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">That you're lying.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">How the fuck can you see that?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Divine powers. You know the supereyes.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">I don't know man, I don't think you 
+have super-shit!</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">That's you, I don't lie, and I said 
+it now, that Oscar doesn't lie.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Okay, Señor.</div>
+
+            <div class="action">Oscar get's a bit angry on the comment, and the car takes 
+off.</div>
+
+            <div class="transition">CUT TO:</div>
+
+            <div class="page-break"></div>
+
+            <div class="scene-heading">INT. CAR - CONTINUOUS</div>
+            <div class="action">Michael parks the car on the road a bit far from the 
+building.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Is this it?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">No, I parked a bit before, so, we 
+don't have the car number if 
+there's a CCTV there.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Your mother have poured some shit 
+in the coffee, because your brain 
+is on something.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">It's not even on the pro-mode yet.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Put it in on the pro mode then.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="parenthetical">(as he is getting out of 
+the car)</div>
+            <div class="dialogue">I will when I'll meet them.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="parenthetical">(as he is getting out of 
+the car)</div>
+            <div class="dialogue">I hope you do.</div>
+
+            <div class="scene-heading">EXT. STREET - CONTINUOUS</div>
+            <div class="action">They start walking towards the place they had to be at.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">On a second thought, I think the 
+movie we saw last night was a bit 
+of shitty.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">I was telling you but you were 
+holding on to the baker guy's balls 
+like they were your parachute.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Whoa, I wasn't hanging off his 
+balls, or anyone's for that matter.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">You were...</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Shut your bitch ass up man!</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Alright, let's not get into another 
+fight now.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">That's what I thought!</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">What is that?</div>
+
+            <div class="action">Both stop walking.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Man, you ain't shit, you don't even 
+have the brain to get this deal and 
+on that note, don't talk unless you 
+absolutely have to.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">You're the leader now?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Yes I am!</div>
+
+            <div class="action">Both start walking, Oscar in the lead.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">No, you're not, we're equals.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Yes, equal in partnership, equal 
+when we'll divide the money, equal 
+when we do the job, equal in 
+everything except in the meetings.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">And, why is that? I got the 
+charisma to charm anyone.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">How about your prom date? Huh?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">You said you don't want to get into 
+another argument and now brought 
+her up, don't you dare talk about 
+her.</div>
+
+            <div class="action">Oscar stops walking and then so does Michael.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Alright, then, promise that you 
+won't talk until you have to.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Okay...</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">No, say it.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Say what?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Say, "I won't talk until I 
+absolutely have to"</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="parenthetical">(like when people lose an 
+argument)</div>
+            <div class="dialogue">I won't talk until I absolutely 
+have to.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Right then.</div>
+
+            <div class="action">They started walking again.</div>
+
+            <div class="transition">CUT TO:</div>
+
+            <div class="scene-heading">INT. RENDEZVOUS LOCATION - CONTINUOUS</div>
+            <div class="action">They both are walking together.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">What's the time?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">It's 10:28</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Let's wait a bit then.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Alright let's smoke a bit then?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Yeah..</div>
+
+            <div class="action">They both walk a bit, and Michael brings out the box of 
+cigarette, offer to Oscar, and picks up one, and then takes 
+one for himself. He brings out his lighter, and lights it, 
+and they both come closer with their cigarettes in their 
+mouth and puffs it.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">So, how much would you be asking?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">I think for every pack, three 
+thousand?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">That's a bit less?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">How much should we ask then?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Six?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">That won't be a bit too much I 
+think?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">I think it would be, but, it's 
+easier to split.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Do you have ADHD?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">I don't know, I think?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Hmm...</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">If we do take this job, it would 
+open us the gate for us towards 
+the...uhm...we'll have more jobs.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Yes we will.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Hmm... don't you think, we should 
+start...</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Dating?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Yea...</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Yeah we should...</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">What kind of girls you like?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Anything but blacks.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">You know what they say?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">What?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Blacks don't crack.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">I haven't had sex with a black yet.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Well, you should.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">I will, maybe hire an escort.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Hire from the elite ones, they have 
+some celebrities up there too.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Celebrities like the film stars?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">The failed ones, and some models, 
+the failed ones basically.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Hmm, interesting, 'kay, let's get 
+in now.</div>
+
+            <div class="scene-heading">INT. RENDEZVOUS LOCATION'S ROOM - CONTINUOUS</div>
+            <div class="action">They both entered the room together, and found VJ and Matt 
+standing nearby there. VJ was standing towards the door while 
+Matt was looking away somewhere, but as the boys walked in, 
+he looked towards them. 
+
+The boys walk in the room, and Michael shuts the door behind 
+him.
+
+After Fifteen Minutes
+
+Michael and Oscar come out of the room. Oscar have some 
+anxious expression, and Michael expression being a bit happy. 
+They start walking out of the location.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">So, fifty five hundred a pack, 
+twenty packs, a pound each, so, a 
+hundred and ten, for twenty pounds. 
+It makes up, fifty five each.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">That's a lot of fucking money.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Yes that is.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">What are you gonna do with it?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">I'll check out that website you 
+told me earlier.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">I am telling you, you won't regret 
+it a bit.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Have you ever used it?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">No, but I have scrolled through it.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">And, what girls you found.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">I found this one chick, she takes 
+6100 pounds for twelve hours and 
+looks like Kendall Jenner.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">For 6100 pounds, that girl better 
+be Kendall Jenner herself.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Man, you haven't seen the photos 
+yet, she's tall, she's British.
+(in a bad British Accent)
+Bri-tish-uh.
+(normal accent)
+British girl gonna moan in fucking 
+British English, she gonna be 
+moaning like, 
+(in a bad British accent 
+again)
+Uhh- Uhh- Ahh-</div>
+
+            <div class="character">OSCAR</div>
+            <div class="parenthetical">(laughs)</div>
+            <div class="dialogue">For 6100 she must be the queen or 
+something man.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">She is better than the queen.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">But do we have to go to England to 
+taste the British cunt?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Or we can call her here, but we 
+have to pay for everything, so, 
+going there is much better.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Yes, it is.</div>
+
+            <div class="transition">CUT TO:</div>
+
+            <div class="scene-heading">EXT. RENDEZVOUS LOCATION</div>
+            <div class="action">They are walking towards the car.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">How many ethnicities have you 
+fucked?</div>
+
+            <div class="action">Oscar stops walking and thinks, Michael stops walking too.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Let me think, uhm, White, Chinese, 
+Japanese, and a hispanic of course. 
+What about you?</div>
+
+            <div class="action">They both start walking.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Uhm, White, Korean.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="parenthetical">(cuts him off)</div>
+            <div class="dialogue">North or South?</div>
+
+            <div class="character">MICHEAL</div>
+            <div class="dialogue">How the fuck would fuck a northie?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">I just had to ask, clear my doubt, 
+it's just a general knowledge 
+question.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">This ain't no general knowledge 
+bitch.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Alright, don't get angry, it was a 
+joke. Alright. What else?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">A Black, and a European.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Euro-Pean, from where?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">From where-where? From Europe.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">From where in Europe?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">I think she was German, or Italian, 
+I don't know, she was a mute.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">You fucked a mute?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Yep</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">So, no moans then?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="parenthetical">(in a non-angry manner, 
+shouted)</div>
+            <div class="dialogue">What?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">Did she moan or not?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Of course she moaned.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">How is she a mute then?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">She couldn't speak, but she could 
+make noises.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">How did you find her?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Tinder</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">So, here in the states?</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Uh-huh.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">I've never been on Tinder.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">Why? You don't like it?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">It's just, very,</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">What?</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">I just don't know, she might be a 
+fucking asshole when I meet her, 
+and then I'd have to sit with her 
+for an hour and then pay the bill 
+too</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">She can pay the bill too, or you 
+can split it.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">I don't do that, you know me. I 
+might be broke as fuck, but I pay 
+for every date.</div>
+
+            <div class="character">MICHAEL</div>
+            <div class="dialogue">I don't make her pay, forcibly, 
+girls just happen to offer it, and 
+then I'm like yeah sure.</div>
+
+            <div class="character">OSCAR</div>
+            <div class="dialogue">They do offer that, but you gotta 
+say no. You're a dumb motherfucker.</div>
+
+            <div class="action">They reach their car and sit inside and then drive off 
+talking.</div>
+
+            <div style="text-align: center; font-weight: 700; margin: 40px 0; font-size: 14pt;">The D-Day</div>
+        </div>
+    </div>
+</body>
+</html>
